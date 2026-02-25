@@ -1,0 +1,49 @@
+{
+    "math": [
+        {
+            "image": "question4.jpg",
+            "answer": [
+                "أ",
+                "ب",
+                "ج",
+                "د"
+            ],
+            "correct": 1
+        },
+        {
+            "image": "question3.jpg",
+            "answer": [
+                "أ",
+                "ب",
+                "ج",
+                "د"
+            ],
+            "correct": 1
+        }
+    ],
+    "arabic": [
+        {
+            "image": "images/question1.jpg",
+            "answer": [
+                "أ",
+                "ب",
+                "ج",
+                "د"
+            ],
+            "correct": 1
+        },
+        {
+            "image": "question2.jpg",
+            "answer": [
+                "أ",
+                "ب",
+                "ج",
+                "د"
+            ],
+            "correct": 2
+        }
+    ],
+    "history": [
+        "img"
+    ]
+}
